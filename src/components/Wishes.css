@@ -1,0 +1,118 @@
+.wishes {
+    padding: 60px 0 80px;
+}
+
+.wishes-card {
+    background: linear-gradient(135deg, #eff6ff 0%, #f0fdfa 100%);
+    border-radius: var(--radius-xl);
+    padding: 60px 40px;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.wishes-icon-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--text-primary);
+}
+
+.wishes-icon-badge .logo-icon {
+    font-size: 24px;
+}
+
+.wishes-title {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.wishes-description {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 32px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wishes-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 400px;
+    margin: 0 auto 24px;
+}
+
+.wishes-input,
+.wishes-textarea {
+    width: 100%;
+    padding: 14px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-primary);
+    transition: var(--transition);
+    background: white;
+}
+
+.wishes-input:focus,
+.wishes-textarea:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.wishes-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.wishes-btn {
+    width: 100%;
+    padding: 14px 28px;
+}
+
+.success-message {
+    padding: 20px 24px;
+    background: white;
+    border-radius: var(--radius-md);
+    color: #065f46;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 24px;
+}
+
+.wishes-footer-text {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.wishes-footer-text a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.wishes-footer-text a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+    .wishes-card {
+        padding: 40px 24px;
+    }
+
+    .wishes-title {
+        font-size: 24px;
+    }
+}
